@@ -19,3 +19,4 @@ lines/local-*
 agent.log
 *.log
 .DS_Store
+prep/openvoice/
